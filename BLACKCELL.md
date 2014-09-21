@@ -1,5 +1,3 @@
-## BLACKCELL
-
 - [API Documentation](https://github.com)
 - [Guide](https://github.com)
 - [Samples](https://github.com)
