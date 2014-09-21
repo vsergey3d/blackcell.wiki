@@ -8,7 +8,7 @@ var some = B.Module.createSome();
 
 If you want to declare a new module, add description to the `build`\\`modules.json`.
 
-```json
+```javascript
 {
     'module-name': {
         src: ['file-a.js', 'file-b.js', 'file-c.js'],
@@ -20,7 +20,7 @@ If you want to declare a new module, add description to the `build`\\`modules.js
 
 If your module requires another modules, add declaration to the `build`\\`deps.json`.
 
-```json
+```javascript
 {
     'module-name': {
         deps: ['some-module', 'another-module']
