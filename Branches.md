@@ -15,7 +15,4 @@ The essence of a feature branch is that it exists as long as the feature is in d
 `Release` branches support preparation of a new release.
 By doing some work on a release branch, the develop branch is cleared to receive changes.
 
-
-<p align="center">
-<img src="img/model.png" />
-</p>
+[[images/model.png]]
