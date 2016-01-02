@@ -1,18 +1,6 @@
-Use rebase (not merge) to sync your branch from time to time.
+There are some rules for working with branches:
 
-### Permanent branches
-
-`Develop` is the main branch where the source code of `HEAD` always reflects a state with the latest delivered development changes.
-
-`Master` is the main branch where the source code of `HEAD` always reflects a production-ready state.
-Each change to this branch should be tagged as new version `v.MAJOR.MINOR.PATH`.
-
-### Transient branches
-
-`Feature` branches are used to develop new features.
-The essence of a feature branch is that it exists as long as the feature is in development, but will eventually be merged back or discarded.
-
-`Release` branches support preparation of a new release.
-By doing some work on a release branch, the develop branch is cleared to receive changes.
-
-[[images/model.png]]
+* Prefer `rebase` to merge.
+* If a commit to the `master` requires [version changing](https://github.com/vsergey3d/blackcell/wiki/Versioning), `tag` it appropriate (e.g. `v.1.0.4`).
+* You should create a new branch for a new feature or nontrivial refactoring (e.g. `multiple_vertex_sources`).
+* You can commit bugfixes to the `master` directly using `rebase`.
