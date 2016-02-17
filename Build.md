@@ -16,10 +16,6 @@ Lint the files
 
     $ grunt lint
 
-Concatenate the files
-
-    $ grunt concat
-
 Minify the files
 
     $ grunt min
@@ -34,12 +30,12 @@ Build documentation
 
 ### Aliases
 
-lint + test + concat + min + doc
+lint + test + min + doc
 
     $ grunt
     $ grunt default
 
-lint + concat
+lint + min
 
     $ grunt dev
 
